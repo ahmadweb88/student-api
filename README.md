@@ -1,5 +1,7 @@
 # Student API
 
+**Live:** https://student-api-qiv4.onrender.com/
+
 A REST API for student registration, JWT login and student CRUD. It is the backend for a student Android app.
 
 - **Stack:** Node.js 20+, Express 5, PostgreSQL (Neon), deployed on Render
@@ -219,6 +221,6 @@ curl -X PUT $BASE_URL/api/students/2 -H "Content-Type: application/json" \
 
 ## Using it from Android
 
-- Live API: `https://<service-name>.onrender.com/`
+- Live API: `https://student-api-qiv4.onrender.com/`
 - Local server from the Android emulator: `http://10.0.2.2:3000/`
 - Save the `token` from login and send it as `Authorization: Bearer <token>` on protected requests.

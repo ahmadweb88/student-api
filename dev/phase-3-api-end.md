@@ -9,49 +9,49 @@
 
 ### 1. Full local testing (curl)
 Success cases:
-- [ ] `GET /` → 200
-- [ ] Register → 201
-- [ ] Login → 200 + token
-- [ ] List students → 200
-- [ ] Get one student → 200
-- [ ] Me → 200
-- [ ] Update myself → 200
-- [ ] Delete myself → 200
+- [x] `GET /` → 200
+- [x] Register → 201
+- [x] Login → 200 + token
+- [x] List students → 200
+- [x] Get one student → 200
+- [x] Me → 200
+- [x] Update myself → 200
+- [x] Delete myself → 200
 
 Failure cases:
-- [ ] Invalid input (short name, bad email, bad phone, short password) → 400
-- [ ] Duplicate email → 409
-- [ ] Wrong password → 401
-- [ ] No token / bad token → 401
-- [ ] Edit or delete another student → 403
-- [ ] Unknown id → 404
-- [ ] id = `abc` → 400
-- [ ] Update to an email already used → 409
+- [x] Invalid input (short name, bad email, bad phone, short password) → 400
+- [x] Duplicate email → 409
+- [x] Wrong password → 401
+- [x] No token / bad token → 401
+- [x] Edit or delete another student → 403
+- [x] Unknown id → 404
+- [x] id = `abc` → 400
+- [x] Update to an email already used → 409
 
 ### 2. README.md
-- [ ] What the API does
-- [ ] Setup steps (`npm install`, `.env`, `npm run dev`)
-- [ ] Env vars table
-- [ ] Endpoint table
-- [ ] curl examples
-- [ ] Note about Render sleep (~50s first request)
+- [x] What the API does
+- [x] Setup steps (`npm install`, `.env`, `npm run dev`)
+- [x] Env vars table
+- [x] Endpoint table
+- [x] curl examples
+- [x] Note about Render sleep (~50s first request)
 
 ### 3. GitHub (**I ask you before pushing**)
-- [ ] `git init`, check `.env` is ignored
-- [ ] First commit
-- [ ] Create GitHub repo and push
+- [x] `git init`, check `.env` is ignored
+- [x] First commit
+- [x] Create GitHub repo and push → https://github.com/ahmadweb88/student-api (private)
 
 ### 4. Render (**you do the account steps, I guide you**)
-- [ ] New → Web Service → connect the GitHub repo
-- [ ] Build command: `npm install`
-- [ ] Start command: `npm start`
-- [ ] Health check path: `/`
-- [ ] Add env vars: `DATABASE_URL`, `JWT_SECRET` (Render sets `PORT` itself)
-- [ ] Deploy is green
+- [x] New → Web Service → connect the GitHub repo
+- [x] Build command: `npm install`
+- [x] Start command: `npm start`
+- [x] Health check path: `/`
+- [x] Add env vars: `DATABASE_URL`, `JWT_SECRET` (Render sets `PORT` itself)
+- [x] Deploy is green
 
 ### 5. Live testing
-- [ ] Run the main success + failure tests on the Render URL
-- [ ] Give the final `BASE_URL` → `https://<your-app>.onrender.com/`
+- [x] Run the main success + failure tests on the Render URL
+- [x] Give the final `BASE_URL` → `https://student-api-qiv4.onrender.com/`
 
 ---
 

@@ -6,7 +6,7 @@ Full plan: [../requirements.md](../requirements.md)
 |---|---|---|
 | 1. Foundation | [phase-1-foundation.md](phase-1-foundation.md) | ✅ Done |
 | 2. Routes (Auth + Students) | [phase-2-routes.md](phase-2-routes.md) | ✅ Done |
-| 3. API End (Test, README, Deploy) | [phase-3-api-end.md](phase-3-api-end.md) | ⬜ Not started |
+| 3. API End (Test, README, Deploy) | [phase-3-api-end.md](phase-3-api-end.md) | ✅ Done |
 
 Status: ⬜ Not started · 🟡 In progress · ✅ Done
 
@@ -23,3 +23,6 @@ Status: ⬜ Not started · 🟡 In progress · ✅ Done
   Switched `sslmode=require` → `verify-full` to remove the pg SSL warning.
 - 2026-12-09: Phase 2 done. Repository, zod validators, JWT middleware, controllers, routes.
   36 local curl tests passed (register, login, list, get, me, update, delete + all failure cases).
+- 2026-12-09: Phase 3 done. README written, pushed to GitHub (private: ahmadweb88/student-api),
+  deployed on Render (Singapore, free). 38 live tests passed (all endpoints, failures, 404, CORS).
+  **Live BASE_URL: https://student-api-qiv4.onrender.com/**
